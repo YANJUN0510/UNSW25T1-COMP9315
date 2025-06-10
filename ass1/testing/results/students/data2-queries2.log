@@ -1,0 +1,150 @@
+
+-- Running some queries --
+
+
+-- Count students
+
+ count 
+-------
+  1000
+(1 row)
+
+
+-- Lookup on Students using id and postadd
+
+   id    |  name  |            postadd             | program |  plan  
+---------+--------+--------------------------------+---------+--------
+ 3022053 | Jacobs | 427 George St, Easton, ZE 5249 |    5744 | DESGA1
+(1 row)
+
+   id    | name |               postadd               | program |  plan  
+---------+------+-------------------------------------+---------+--------
+ 3026356 | Su   | 32 Elizabeth Rd, Southgate, EL 8561 |    4931 | ECONA1
+(1 row)
+
+ id | name | postadd | program | plan 
+----+------+---------+---------+------
+(0 rows)
+
+ count 
+-------
+     1
+(1 row)
+
+ count 
+-------
+     1
+(1 row)
+
+ count 
+-------
+     0
+(1 row)
+
+
+-- Check ordering for PostAddress
+
+   id    |   name   |                postadd                 | program |  plan  
+---------+----------+----------------------------------------+---------+--------
+ 3036037 | Levinsky | 13 Queen HWY, Central, AR 7349         |    4647 | DRAPA1
+ 3025710 | Jacobs   | 141 Queen HWY, Central, AR 7349        |    4052 | ADMNFN
+ 3020769 | Levinsky | 161 Park HWY, Central, AR 7349         |    4145 | INFSC1
+ 3089052 | Hansen   | U46/177 Church St, Central, AR 7349    |    3407 | LANDB1
+ 3022775 | Talagi   | 218 Station St, Central, AR 7349       |    5397 | PLANB1
+ 3032875 | Carlisle | U50/294 Victoria Ave, Central, AR 7349 |    4632 | THFIA1
+ 3049726 | Carlisle | 326 Elizabeth St, Central, AR 7349     |    9697 | GBATAS
+ 3012871 | Jacobs   | 342 Elizabeth Rd, Central, AR 7349     |    7595 | THFIA1
+ 3024069 | Reis     | 346 Queen HWY, Central, AR 7349        |    3801 | ARCHC1
+ 3084675 | Shehabi  | U44/442 Station Rd, Central, AR 7349   |    2749 | THFIA1
+(10 rows)
+
+   id    |   name   |                postadd                 | program |  plan  
+---------+----------+----------------------------------------+---------+--------
+ 3048009 | Levinsky | 69 Elizabeth Ave, Westville, ZE 5780   |    8637 | ACCTAS
+ 3038508 | Reis     | U19/52 Victoria Rd, Westville, ZE 5780 |    8091 | ARCHC1
+ 3016901 | Talagi   | 464 Victoria Rd, Westville, ZE 5780    |    7931 | MECHAS
+ 3052731 | Shehabi  | 464 Victoria Rd, Westville, ZE 5780    |    8879 | PSYCA1
+ 3062770 | Carlisle | U40/440 Church St, Westville, ZE 5780  |    3633 | ACCTA1
+ 3076001 | Reis     | 428 Station Rd, Westville, ZE 5780     |    4062 | ZHSSCS
+ 3031028 | Su       | 42 Queen Rd, Westville, ZE 5780        |    1418 | ZHSSFS
+ 3016836 | Su       | 402 Main HWY, Westville, ZE 5780       |    1143 | MANFA1
+ 3097578 | Shehabi  | 380 Church Ave, Westville, ZE 5780     |    1723 | MANFA1
+ 3028922 | Hansen   | 302 Victoria HWY, Westville, ZE 5780   |    7681 | FINSAD
+(10 rows)
+
+
+-- Check grouping based on postadd (look for repeated postadds)
+
+ show_postcode |       show       | count 
+---------------+------------------+-------
+ 6338          | Market Rd, ZE    |     4
+ 8485          | Queen Ave, EL    |     4
+ 9847          | Church St, EL    |     4
+ 9847          | Station St, EL   |     4
+ 1694          | Elizabeth Rd, AR |     3
+ 1694          | Queen Rd, AR     |     3
+ 2705          | Elizabeth St, CE |     3
+ 4193          | Main Ave, ZE     |     3
+ 4267          | Victoria HWY, AU |     3
+ 4743          | King HWY, CE     |     3
+ 5456          | Victoria HWY, CE |     3
+ 5535          | Church St, AU    |     3
+ 5535          | Main Rd, AU      |     3
+ 5780          | Queen Rd, ZE     |     3
+ 5780          | Victoria Rd, ZE  |     3
+ 6338          | George St, ZE    |     3
+ 6338          | Queen Ave, ZE    |     3
+ 6867          | Queen HWY, NO    |     3
+ 7070          | Main Ave, NO     |     3
+ 7297          | Station St, EL   |     3
+(20 rows)
+
+       show       | count 
+------------------+-------
+ Elizabeth Rd, AR |    12
+ Victoria Ave, EL |    11
+ Victoria HWY, CE |    10
+ George Ave, EL   |    10
+ George Ave, AU   |    10
+ Station St, EL   |     9
+ Park St, EL      |     9
+ Market Rd, CE    |     9
+ King HWY, EL     |     9
+ George Ave, CE   |     9
+ Church St, EL    |     9
+ Victoria St, EL  |     8
+ Queen Rd, ZE     |     8
+ Market HWY, AU   |     8
+ Main St, NO      |     8
+ Main HWY, NO     |     8
+ Main Ave, NO     |     8
+ King Rd, AR      |     8
+ King HWY, CE     |     8
+ George St, ZE    |     8
+(20 rows)
+
+ show_unit |       show        | count 
+-----------+-------------------+-------
+ NULL      | Victoria Ave, EL  |     8
+ NULL      | Elizabeth Rd, AR  |     7
+ NULL      | Church St, AU     |     6
+ NULL      | Elizabeth HWY, ZE |     6
+ NULL      | George Ave, CE    |     6
+ NULL      | Market HWY, AU    |     6
+ NULL      | Market Rd, CE     |     6
+ NULL      | Queen Rd, ZE      |     6
+ NULL      | Station St, CE    |     6
+ NULL      | George Ave, AU    |     5
+ NULL      | George St, EL     |     5
+ NULL      | George St, ZE     |     5
+ NULL      | Main HWY, NO      |     5
+ NULL      | Main St, EL       |     5
+ NULL      | Queen Ave, ZE     |     5
+ NULL      | Queen HWY, NO     |     5
+ NULL      | Station Rd, EL    |     5
+ NULL      | Station St, EL    |     5
+ NULL      | Station St, NO    |     5
+ NULL      | Victoria St, ZE   |     5
+(20 rows)
+
+

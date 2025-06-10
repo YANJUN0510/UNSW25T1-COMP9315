@@ -1,0 +1,27 @@
+
+-- Check to see whether hash index works
+
+CREATE INDEX
+                                                           QUERY PLAN                                                           
+--------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on students  (REMOVED_TIME rows=50 REMOVED_WIDTH) (REMOVED_TIME rows=200 loops=1)
+   Recheck Cond: (postadd = 'U38/272 King St, Westville, CE 1941'::postaddress)
+   REMOVED_BLOCKS
+   ->  Bitmap Index Scan on students_postadd_idx  (REMOVED_TIME rows=50 REMOVED_WIDTH) (REMOVED_TIME rows=200 loops=1)
+         Index Cond: (postadd = 'U38/272 King St, Westville, CE 1941'::postaddress)
+REMOVED_TIME
+REMOVED_TIME
+(7 rows)
+
+                                                          QUERY PLAN                                                          
+------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on students  (REMOVED_TIME rows=50 REMOVED_WIDTH) (REMOVED_TIME rows=0 loops=1)
+   Recheck Cond: (postadd = 'U38/272 King St, Westville, AR 7393'::postaddress)
+   ->  Bitmap Index Scan on students_postadd_idx  (REMOVED_TIME rows=50 REMOVED_WIDTH) (REMOVED_TIME rows=0 loops=1)
+         Index Cond: (postadd = 'U38/272 King St, Westville, AR 7393'::postaddress)
+REMOVED_TIME
+REMOVED_TIME
+(6 rows)
+
+DROP INDEX
+

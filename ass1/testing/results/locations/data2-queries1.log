@@ -1,0 +1,422 @@
+ count 
+-------
+   100
+(1 row)
+
+ lid |                           postadd                            
+-----+--------------------------------------------------------------
+   1 | U40/182 George St, Westville, AU 4203
+   2 | U31/156 Queen St, Westville, EL 2992
+   3 | U15/173 Emerald Forest Hwy, Hillsborough, NO 5865
+   4 | U35/76 MARket St, Southgate, AR 7279
+   5 | U13/39 King Ave, Lakeside, AR 4988
+   6 | U27/432 Grand Emperor Ave, Greenwood, ZE 5860
+   7 | U3/190 Main Hwy, Southgate, NO 4486
+   8 | U36/431 PARk Rd, Easton, ZE 5499
+   9 | U22/7 StARlight Rd, NOrthside, AU 3024
+  10 | U30/477 Main St, Easton, ZE 5499
+  11 | U37/97 PARk St, Southgate, NO 4486
+  12 | U14/271 Sunset Horizon Ave, NOrthside, CE 6908
+  13 | U18/210 Main Hwy, Southgate, NO 4486
+  14 | U11/351 MARket Hwy, Southgate, NO 4486
+  15 | U24/392 CELestial GARden St, Easton, AU 7890
+  16 | U46/267 Station Rd, Greenwood, AU 9998
+  17 | U44/28 PARk St, Easton, CE 5270
+  18 | U32/252 CELestial GARden Rd, Hillsborough, AU 8699
+  19 | U46/53 Eternal HARmony Rd, Westville, AR 7802
+  20 | U25/438 Eternal HARmony Rd, Easton, AU 7890
+  21 | U17/488 King Hwy, NOrthside, AR 3204
+  22 | U11/280 Crystal Moonlight Serenade Hwy, Southgate, NO 4486
+  23 | U39/102 King Hwy, Southgate, NO 4486
+  24 | U27/345 Royal Heritage Hwy, Southgate, ZE 5927
+  25 | U5/226 Royal Heritage Ave, NOrthside, EL 4582
+  26 | U28/480 King Hwy, Lakeside, AR 4988
+  27 | U30/385 Queen Rd, CEntral, AU 8975
+  28 | U16/187 Victoria Rd, CEntral, ZE 6252
+  29 | U36/345 Sunset Horizon St, CEntral, CE 4092
+  30 | U35/189 Emerald Forest Ave, CEntral, AR 8590
+  31 | U46/187 MARket Hwy, Southgate, CE 9666
+  32 | U26/446 Station Rd, Easton, AU 7890
+  33 | U40/41 Royal Heritage St, Westville, AR 7802
+  34 | U39/41 Golden Willow Ave, Greenwood, CE 4523
+  35 | U49/56 King St, Greenwood, EL 7523
+  36 | U31/48 Church St, Greenwood, AR 5188
+  37 | U24/372 PARk Rd, Easton, CE 5270
+  38 | U15/54 Church Ave, Easton, CE 5270
+  39 | U8/124 PARk Hwy, Southgate, NO 4486
+  40 | U7/257 Main Rd, NOrthside, AR 3204
+  41 | U17/130 Sunset Horizon Ave, CEntral, CE 4092
+  42 | U38/276 Main Ave, CEntral, CE 4092
+  43 | U21/362 King Hwy, Easton, EL 7989
+  44 | U42/230 Sunset Horizon Ave, Lakeside, AU 6561
+  45 | U3/213 King Rd, Southgate, NO 4486
+  46 | U48/19 George Hwy, Lakeside, CE 2225
+  47 | U46/248 MARket Ave, Westville, EL 7501
+  48 | U27/477 Church Hwy, Greenwood, AR 5188
+  49 | U50/27 ELizabeth St, Easton, AU 7890
+  50 | U23/37 CELestial GARden Ave, CEntral, AU 8975
+  51 | U19/272 Queen Hwy, NOrthside, AR 3204
+  52 | U21/203 Sunset Horizon Hwy, Lakeside, AU 6561
+  53 | U36/149 Station Hwy, CEntral, ZE 6252
+  54 | U48/317 ELizabeth St, Hillsborough, CE 7359
+  55 | U16/181 Crimson Maple St, Southgate, AR 7279
+  56 | U13/301 Moonlit Serenade Hwy, Lakeside, ZE 9529
+  57 | U29/165 Grand Emperor Ave, Westville, NO 8546
+  58 | U40/159 PARk Ave, Easton, CE 5270
+  59 | U43/369 Grand Emperor Rd, Greenwood, ZE 5860
+  60 | U41/312 George St, Hillsborough, EL 7403
+  61 | U6/149 King Hwy, Westville, AU 4203
+  62 | U4/266 George Hwy, Greenwood, CE 4523
+  63 | U30/63 Station Rd, Southgate, AR 5583
+  64 | U28/161 King Hwy, Southgate, NO 4486
+  65 | U17/121 Station St, Greenwood, NO 7644
+  66 | U42/61 MARket Hwy, Hillsborough, NO 5865
+  67 | U14/257 King Ave, Southgate, EL 9211
+  68 | U27/68 Main Rd, CEntral, CE 4092
+  69 | U30/49 PARk Hwy, Hillsborough, CE 7722
+  70 | U23/472 Moonlit Serenade Rd, CEntral, AU 8975
+  71 | U16/149 Queen Ave, Southgate, EL 9211
+  72 | U32/287 George Hwy, SolARa, NO 5865
+  73 | U11/112 King Hwy, Westville, AU 4203
+  74 | U8/239 Moonlit Serenade Ave, Southgate, AR 2062
+  75 | U43/295 George Hwy, LunARis, NO 5865
+  76 | U37/306 Main Rd, Hillsborough, ZE 9651
+  77 | U22/223 ELizabeth Hwy, Greenwood, AR 5188
+  78 | U1/228 Church Hwy, Easton, EL 7989
+  79 | U27/100 Moonlit Serenade St, CEntral, ZE 2855
+  80 | U1/94 Eternal HARmony Rd, Westville, NO 8546
+  81 | U30/380 ELizabeth Ave, Easton, AU 7890
+  82 | U48/142 George St, Southgate, AR 7279
+  83 | U2/181 Victoria Rd, CEntral, ZE 6252
+  84 | U41/255 George Rd, Greenwood, CE 8701
+  85 | U27/360 King Hwy, Lakeside, CE 2225
+  86 | U47/191 Main Rd, Easton, EL 7989
+  87 | U35/380 The Grand Imperial BoulevARd Ave, NOrthside, EL 4582
+  88 | U19/36 Queen Ave, Southgate, AR 7279
+  89 | U3/100 Victoria Ave, Lakeside, AU 5135
+  90 | B33/240 Emerald Forest HWY, Hillsborough, NO 5865
+  91 | 240 Emerald Forest HWY, Hillsborough, NO 5865
+  92 | U1/308 King Rd, ELdoria, NO 5865
+  93 | U16/253 Eternal HARmony Rd, Westville, AU 4203
+  94 | U44/224 Main Rd, CEntral, AR 8590
+  95 | U31/177 Moonlit Serenade Rd, Westville, ZE 1085
+  96 | U37/497 PARk Hwy, NOrthside, AR 3204
+  97 | U32/400 Church St, Easton, ZE 9640
+  98 | U36/116 Crimson Maple Rd, Hillsborough, AU 8699
+  99 | U3/307 PARk Ave, Southgate, NO 4486
+ 100 | U14/211 King Rd, Lakeside, AR 4988
+(100 rows)
+
+ show_postcode 
+---------------
+ 4203
+ 2992
+ 5865
+ 7279
+ 4988
+ 5860
+ 4486
+ 5499
+ 3024
+ 5499
+ 4486
+ 6908
+ 4486
+ 4486
+ 7890
+ 9998
+ 5270
+ 8699
+ 7802
+ 7890
+ 3204
+ 4486
+ 4486
+ 5927
+ 4582
+ 4988
+ 8975
+ 6252
+ 4092
+ 8590
+ 9666
+ 7890
+ 7802
+ 4523
+ 7523
+ 5188
+ 5270
+ 5270
+ 4486
+ 3204
+ 4092
+ 4092
+ 7989
+ 6561
+ 4486
+ 2225
+ 7501
+ 5188
+ 7890
+ 8975
+ 3204
+ 6561
+ 6252
+ 7359
+ 7279
+ 9529
+ 8546
+ 5270
+ 5860
+ 7403
+ 4203
+ 4523
+ 5583
+ 4486
+ 7644
+ 5865
+ 9211
+ 4092
+ 7722
+ 8975
+ 9211
+ 5865
+ 4203
+ 2062
+ 5865
+ 9651
+ 5188
+ 7989
+ 2855
+ 8546
+ 7890
+ 7279
+ 6252
+ 8701
+ 2225
+ 7989
+ 4582
+ 7279
+ 5135
+ 5865
+ 5865
+ 5865
+ 4203
+ 8590
+ 1085
+ 3204
+ 9640
+ 8699
+ 4486
+ 4988
+(100 rows)
+
+ show_unit 
+-----------
+ U40
+ U31
+ U15
+ U35
+ U13
+ U27
+ U3
+ U36
+ U22
+ U30
+ U37
+ U14
+ U18
+ U11
+ U24
+ U46
+ U44
+ U32
+ U46
+ U25
+ U17
+ U11
+ U39
+ U27
+ U5
+ U28
+ U30
+ U16
+ U36
+ U35
+ U46
+ U26
+ U40
+ U39
+ U49
+ U31
+ U24
+ U15
+ U8
+ U7
+ U17
+ U38
+ U21
+ U42
+ U3
+ U48
+ U46
+ U27
+ U50
+ U23
+ U19
+ U21
+ U36
+ U48
+ U16
+ U13
+ U29
+ U40
+ U43
+ U41
+ U6
+ U4
+ U30
+ U28
+ U17
+ U42
+ U14
+ U27
+ U30
+ U23
+ U16
+ U32
+ U11
+ U8
+ U43
+ U37
+ U22
+ U1
+ U27
+ U1
+ U30
+ U48
+ U2
+ U41
+ U27
+ U47
+ U35
+ U19
+ U3
+ B33
+ NULL
+ U1
+ U16
+ U44
+ U31
+ U37
+ U32
+ U36
+ U3
+ U14
+(100 rows)
+
+                 show                 
+--------------------------------------
+ George St, AU
+ Queen St, EL
+ Emerald Forest Hwy, NO
+ MARket St, AR
+ King Ave, AR
+ Grand Emperor Ave, ZE
+ Main Hwy, NO
+ PARk Rd, ZE
+ StARlight Rd, AU
+ Main St, ZE
+ PARk St, NO
+ Sunset Horizon Ave, CE
+ Main Hwy, NO
+ MARket Hwy, NO
+ CELestial GARden St, AU
+ Station Rd, AU
+ PARk St, CE
+ CELestial GARden Rd, AU
+ Eternal HARmony Rd, AR
+ Eternal HARmony Rd, AU
+ King Hwy, AR
+ Crystal Moonlight Serenade Hwy, NO
+ King Hwy, NO
+ Royal Heritage Hwy, ZE
+ Royal Heritage Ave, EL
+ King Hwy, AR
+ Queen Rd, AU
+ Victoria Rd, ZE
+ Sunset Horizon St, CE
+ Emerald Forest Ave, AR
+ MARket Hwy, CE
+ Station Rd, AU
+ Royal Heritage St, AR
+ Golden Willow Ave, CE
+ King St, EL
+ Church St, AR
+ PARk Rd, CE
+ Church Ave, CE
+ PARk Hwy, NO
+ Main Rd, AR
+ Sunset Horizon Ave, CE
+ Main Ave, CE
+ King Hwy, EL
+ Sunset Horizon Ave, AU
+ King Rd, NO
+ George Hwy, CE
+ MARket Ave, EL
+ Church Hwy, AR
+ ELizabeth St, AU
+ CELestial GARden Ave, AU
+ Queen Hwy, AR
+ Sunset Horizon Hwy, AU
+ Station Hwy, ZE
+ ELizabeth St, CE
+ Crimson Maple St, AR
+ Moonlit Serenade Hwy, ZE
+ Grand Emperor Ave, NO
+ PARk Ave, CE
+ Grand Emperor Rd, ZE
+ George St, EL
+ King Hwy, AU
+ George Hwy, CE
+ Station Rd, AR
+ King Hwy, NO
+ Station St, NO
+ MARket Hwy, NO
+ King Ave, EL
+ Main Rd, CE
+ PARk Hwy, CE
+ Moonlit Serenade Rd, AU
+ Queen Ave, EL
+ George Hwy, NO
+ King Hwy, AU
+ Moonlit Serenade Ave, AR
+ George Hwy, NO
+ Main Rd, ZE
+ ELizabeth Hwy, AR
+ Church Hwy, EL
+ Moonlit Serenade St, ZE
+ Eternal HARmony Rd, NO
+ ELizabeth Ave, AU
+ George St, AR
+ Victoria Rd, ZE
+ George Rd, CE
+ King Hwy, CE
+ Main Rd, EL
+ The Grand Imperial BoulevARd Ave, EL
+ Queen Ave, AR
+ Victoria Ave, AU
+ Emerald Forest HWY, NO
+ Emerald Forest HWY, NO
+ King Rd, NO
+ Eternal HARmony Rd, AU
+ Main Rd, AR
+ Moonlit Serenade Rd, ZE
+ PARk Hwy, AR
+ Church St, ZE
+ Crimson Maple Rd, AU
+ PARk Ave, NO
+ King Rd, AR
+(100 rows)
+
+

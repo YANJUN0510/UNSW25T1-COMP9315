@@ -1,0 +1,150 @@
+
+-- Running some queries --
+
+
+-- Count students
+
+ count 
+-------
+ 10000
+(1 row)
+
+
+-- Lookup on Students using id and postadd
+
+   id    |  name  |               postadd                | program |  plan  
+---------+--------+--------------------------------------+---------+--------
+ 3022053 | Jacobs | 40 Market HWY, Hillsborough, AU 8549 |    5744 | DESGA1
+(1 row)
+
+   id    |   name   |             postadd             | program |  plan  
+---------+----------+---------------------------------+---------+--------
+ 3026356 | Levinsky | 225 Main St, Northside, NO 5716 |    5583 | AVIAB1
+(1 row)
+
+ id | name | postadd | program | plan 
+----+------+---------+---------+------
+(0 rows)
+
+ count 
+-------
+   200
+(1 row)
+
+ count 
+-------
+   200
+(1 row)
+
+ count 
+-------
+     0
+(1 row)
+
+
+-- Check ordering for PostAddress
+
+   id    |   name   |               postadd               | program |  plan  
+---------+----------+-------------------------------------+---------+--------
+ 3000820 | Wu       | U46/177 Church St, Central, AR 7349 |    2409 | LAWSAS
+ 3001042 | Wu       | U46/177 Church St, Central, AR 7349 |    4976 | FINSA1
+ 3001298 | Shehabi  | U46/177 Church St, Central, AR 7349 |    3198 | DIGMA1
+ 3001530 | Carlisle | U46/177 Church St, Central, AR 7349 |    4391 | MINEOS
+ 3001717 | Wu       | U46/177 Church St, Central, AR 7349 |    1366 | MANFA1
+ 3001797 | Hansen   | U46/177 Church St, Central, AR 7349 |    9040 | FINSAD
+ 3002015 | Levinsky | U46/177 Church St, Central, AR 7349 |    3592 | MATHM1
+ 3002122 | Carlisle | U46/177 Church St, Central, AR 7349 |    7393 | BIOTA2
+ 3002271 | Reis     | U46/177 Church St, Central, AR 7349 |    5377 | MNGTSJ
+ 3002527 | Wu       | U46/177 Church St, Central, AR 7349 |    3231 | RESTBS
+(10 rows)
+
+   id    |   name   |               postadd               | program |  plan  
+---------+----------+-------------------------------------+---------+--------
+ 3000102 | Talagi   | U49/463 King St, Southgate, ZE 4193 |    6737 | ACCTA1
+ 3002284 | Su       | U49/463 King St, Southgate, ZE 4193 |    5311 | MARKAS
+ 3002405 | Reis     | U49/463 King St, Southgate, ZE 4193 |    4299 | LAWSAS
+ 3002698 | Levinsky | U49/463 King St, Southgate, ZE 4193 |    4981 | MATHM1
+ 3002942 | Jacobs   | U49/463 King St, Southgate, ZE 4193 |    2252 | GBATAS
+ 3003098 | Talagi   | U49/463 King St, Southgate, ZE 4193 |    9709 | AVIAB1
+ 3003161 | Jacobs   | U49/463 King St, Southgate, ZE 4193 |    9306 | PETRAR
+ 3003931 | Talagi   | U49/463 King St, Southgate, ZE 4193 |    4224 | CVENAR
+ 3004262 | Reis     | U49/463 King St, Southgate, ZE 4193 |    7121 | BIOMAR
+ 3004587 | Hansen   | U49/463 King St, Southgate, ZE 4193 |    8292 | SPANA1
+(10 rows)
+
+
+-- Check grouping based on postadd (look for repeated postadds)
+
+ show_postcode |       show       | count 
+---------------+------------------+-------
+ 8147          | Main HWY, AR     |   400
+ 1694          | Park Ave, AR     |   200
+ 1694          | Park St, AR      |   200
+ 1941          | King St, CE      |   200
+ 1941          | Victoria Ave, CE |   200
+ 2435          | Elizabeth Rd, NO |   200
+ 2435          | King HWY, NO     |   200
+ 2705          | Church Rd, CE    |   200
+ 4193          | King St, ZE      |   200
+ 4193          | Main St, ZE      |   200
+ 4223          | Main Rd, NO      |   200
+ 4267          | Elizabeth St, AU |   200
+ 4485          | Elizabeth St, EL |   200
+ 4485          | Main St, EL      |   200
+ 5249          | Station Ave, ZE  |   200
+ 5456          | Church Ave, CE   |   200
+ 5456          | Main Ave, CE     |   200
+ 5716          | Church HWY, NO   |   200
+ 5716          | Main St, NO      |   200
+ 6867          | Market HWY, NO   |   200
+(20 rows)
+
+       show       | count 
+------------------+-------
+ Park HWY, EL     |   400
+ Main HWY, AR     |   400
+ King St, ZE      |   400
+ Elizabeth St, AU |   400
+ Victoria St, AU  |   200
+ Victoria Ave, EL |   200
+ Victoria Ave, CE |   200
+ Station Ave, ZE  |   200
+ Queen Rd, CE     |   200
+ Queen HWY, EL    |   200
+ Queen Ave, NO    |   200
+ Park St, EL      |   200
+ Park St, AR      |   200
+ Park HWY, ZE     |   200
+ Park Ave, CE     |   200
+ Park Ave, AR     |   200
+ Market Rd, NO    |   200
+ Market Rd, AU    |   200
+ Market HWY, NO   |   200
+ Market HWY, AU   |   200
+(20 rows)
+
+ show_unit |       show       | count 
+-----------+------------------+-------
+ NULL      | Main HWY, AR     |   400
+ NULL      | Park HWY, EL     |   400
+ U7        | Church HWY, NO   |   200
+ U49       | King St, ZE      |   200
+ U48       | Main St, EL      |   200
+ U47       | George Ave, CE   |   200
+ U46       | Church St, AR    |   200
+ U46       | Queen Ave, NO    |   200
+ U45       | King St, ZE      |   200
+ U42       | Church Ave, AR   |   200
+ U42       | Market Rd, NO    |   200
+ U38       | King St, CE      |   200
+ U35       | King HWY, NO     |   200
+ U34       | Main St, ZE      |   200
+ U31       | Park HWY, ZE     |   200
+ U28       | Station Ave, ZE  |   200
+ U25       | Market Ave, NO   |   200
+ U23       | Elizabeth Rd, NO |   200
+ U17       | Elizabeth St, AU |   200
+ U12       | Elizabeth St, AU |   200
+(20 rows)
+
+

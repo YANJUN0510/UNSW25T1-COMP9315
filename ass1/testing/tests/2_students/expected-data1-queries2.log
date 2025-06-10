@@ -1,0 +1,120 @@
+
+-- Running some queries --
+
+
+-- Count students
+
+ count 
+-------
+   100
+(1 row)
+
+
+-- Lookup on Students using id and postadd
+
+   id    |  name  |              postadd               | program |  plan  
+---------+--------+------------------------------------+---------+--------
+ 3022053 | Jacobs | U41/53 Market Rd, Central, AR 7349 |    5003 | LANDB1
+(1 row)
+
+   id    |  name  |                                                                                                                               postadd                                                                                                                               | program |  plan  
+---------+--------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+--------
+ 3026356 | Talagi | 173 Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Victoria Ave, Northside Northside Northside Northside Northside Northside Northside Northside, NO 5716 |    5583 | AVIAB1
+(1 row)
+
+ id | name | postadd | program | plan 
+----+------+---------+---------+------
+(0 rows)
+
+ count 
+-------
+     1
+(1 row)
+
+ count 
+-------
+     1
+(1 row)
+
+ count 
+-------
+     0
+(1 row)
+
+
+-- Check ordering for PostAddress
+
+   id    |   name   |                postadd                | program |  plan  
+---------+----------+---------------------------------------+---------+--------
+ 3049632 | Talagi   | U46/177 Church St, Central, AR 7349   |    3265 | TELEA1
+ 3038715 | Jacobs   | 219 Queen St, Central, AR 7349        |    8487 | SOCWFS
+ 3054058 | Reis     | U50/282 King Ave, Central, AR 7349    |    2812 | FINSDS
+ 3060917 | Shehabi  | U12/331 Market HWY, Central, AR 7349  |    6796 | ECONA1
+ 3036902 | Talagi   | U32/5 George St, Central, AR 7349     |    7714 | THFIA1
+ 3022053 | Jacobs   | U41/53 Market Rd, Central, AR 7349    |    5003 | LANDB1
+ 3011522 | Jacobs   | 114 Main HWY, Easton, AR 8147         |    4183 | CHEMA1
+ 3057381 | Hansen   | U45/154 Victoria HWY, Easton, AR 8147 |    5675 | LAWSAR
+ 3062533 | Carlisle | U29/436 Elizabeth St, Easton, AR 8147 |    9404 | RESTBS
+ 3033658 | Hansen   | 488 King Rd, Easton, AR 8147          |    4315 | SESCKS
+(10 rows)
+
+   id    |    name     |                postadd                | program |  plan  
+---------+-------------+---------------------------------------+---------+--------
+ 3069880 | Talagi      | 377 Queen Rd, Westville, ZE 5780      |    2629 | CHEMA1
+ 3044925 | Wu          | 364 Victoria Ave, Westville, ZE 5780  |    8112 | LANDB1
+ 3061593 | Enkhtuvshin | 308 Elizabeth HWY, Westville, ZE 5780 |    4931 | ARCHC1
+ 3054720 | Shehabi     | 434 Park Rd, Southgate, ZE 4193       |    4669 | FINSA1
+ 3079595 | Shehabi     | 253 George HWY, Southgate, ZE 4193    |    2401 | LAWSAS
+ 3077959 | Levinsky    | 230 Queen St, Northside, ZE 6338      |    4973 | CVENA1
+ 3098864 | Jacobs      | 137 Queen Rd, Northside, ZE 6338      |    2157 | MNGTSJ
+ 3072519 | Enkhtuvshin | 417 Park Rd, Lakeside, ZE 7872        |    3209 | ATAXB1
+ 3051236 | Hansen      | U22/75 Park St, Easton, ZE 5249       |    1201 | ELECA1
+ 3083720 | Reis        | U7/306 Queen HWY, Easton, ZE 5249     |    2320 | THFIA1
+(10 rows)
+
+
+-- Check grouping based on postadd (look for repeated postadds)
+
+ show_postcode |      show       | count 
+---------------+-----------------+-------
+ 4743          | Station Ave, CE |     2
+ 5249          | Park St, ZE     |     2
+ 6867          | Station St, NO  |     2
+(3 rows)
+
+       show       | count 
+------------------+-------
+ Church St, CE    |     3
+ Victoria HWY, AU |     2
+ Victoria HWY, AR |     2
+ Victoria Ave, CE |     2
+ Station St, NO   |     2
+ Station Ave, NO  |     2
+ Station Ave, CE  |     2
+ Queen St, AU     |     2
+ Queen St, AR     |     2
+ Queen Rd, ZE     |     2
+ Park St, ZE      |     2
+ Park Rd, ZE      |     2
+ Market Rd, AU    |     2
+ Main Rd, AR      |     2
+ King HWY, CE     |     2
+ George St, AR    |     2
+ Elizabeth St, AR |     2
+ Church St, AU    |     2
+ Church St, AR    |     2
+ Church HWY, EL   |     2
+(20 rows)
+
+ show_unit |       show       | count 
+-----------+------------------+-------
+ NULL      | Church Ave, NO   |     2
+ NULL      | Church St, AU    |     2
+ NULL      | Park Rd, ZE      |     2
+ NULL      | Queen Rd, ZE     |     2
+ NULL      | Queen St, AR     |     2
+ NULL      | Station St, NO   |     2
+ NULL      | Victoria Ave, CE |     2
+(7 rows)
+
+

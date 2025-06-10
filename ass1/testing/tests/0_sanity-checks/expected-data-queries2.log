@@ -1,0 +1,175 @@
+
+-- Checking invalid PostAddress, should raise error message
+
+psql:/REMOVED_PATH/queries2.sql:5: ERROR:  invalid input syntax for type PostAddress: "U19/ 36 Queen Ave, Southgate, AR 7279"
+LINE 1: select 'U19/ 36 Queen Ave, Southgate, AR 7279'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:6: ERROR:  invalid input syntax for type PostAddress: "U19/Queen Ave, Southgate, AR 7279"
+LINE 1: select 'U19/Queen Ave, Southgate, AR 7279'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:7: ERROR:  invalid input syntax for type PostAddress: "U19/36 Queen Ave, Southgate, A 7279"
+LINE 1: select 'U19/36 Queen Ave, Southgate, A 7279'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:8: ERROR:  invalid input syntax for type PostAddress: "240 Emerald Forest HWY, Hillsborough, N3 5865"
+LINE 1: select '240 Emerald Forest HWY, Hillsborough, N3 5865'::Post...
+               ^
+psql:/REMOVED_PATH/queries2.sql:9: ERROR:  invalid input syntax for type PostAddress: "U19/36 Queen Ave, Southgate, AR7279"
+LINE 1: select 'U19/36 Queen Ave, Southgate, AR7279'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:10: ERROR:  invalid input syntax for type PostAddress: "U19/36 Queen Ave, Southgate, AR 72A9"
+LINE 1: select 'U19/36 Queen Ave, Southgate, AR 72A9'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:11: ERROR:  invalid input syntax for type PostAddress: "19/36 Queen Ave, Southgate, AR 7279"
+LINE 1: select '19/36 Queen Ave, Southgate, AR 7279'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:12: ERROR:  invalid input syntax for type PostAddress: "240 Emerald Forest HWY Hillsborough NO 5865"
+LINE 1: select '240 Emerald Forest HWY Hillsborough NO 5865'::PostAd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:13: ERROR:  invalid input syntax for type PostAddress: "240 Emerald Forest HwY, Hillsborough, no 5865"
+LINE 1: select '240 Emerald Forest HwY, Hillsborough, no 5865'::Post...
+               ^
+psql:/REMOVED_PATH/queries2.sql:14: ERROR:  invalid input syntax for type PostAddress: "7/120 Broadway, San Francisco, CA 9410"
+LINE 1: select '7/120 Broadway, San Francisco, CA 9410'::PostAddress...
+               ^
+psql:/REMOVED_PATH/queries2.sql:15: ERROR:  invalid input syntax for type PostAddress: "AB3/120 Broadway, San Francisco, CA 9410"
+LINE 1: select 'AB3/120 Broadway, San Francisco, CA 9410'::PostAddre...
+               ^
+psql:/REMOVED_PATH/queries2.sql:16: ERROR:  invalid input syntax for type PostAddress: "A7-/120 Broadway, San Francisco, CA 9410"
+LINE 1: select 'A7-/120 Broadway, San Francisco, CA 9410'::PostAddre...
+               ^
+psql:/REMOVED_PATH/queries2.sql:17: ERROR:  invalid input syntax for type PostAddress: "7U/120 Broadway, San Francisco, CA 9410"
+LINE 1: select '7U/120 Broadway, San Francisco, CA 9410'::PostAddres...
+               ^
+psql:/REMOVED_PATH/queries2.sql:18: ERROR:  invalid input syntax for type PostAddress: "U7U/120 Broadway, San Francisco, CA 9410"
+LINE 1: select 'U7U/120 Broadway, San Francisco, CA 9410'::PostAddre...
+               ^
+psql:/REMOVED_PATH/queries2.sql:19: ERROR:  invalid input syntax for type PostAddress: "A3//120 Broadway, San Francisco, CA 9410"
+LINE 1: select 'A3//120 Broadway, San Francisco, CA 9410'::PostAddre...
+               ^
+psql:/REMOVED_PATH/queries2.sql:20: ERROR:  invalid input syntax for type PostAddress: "/120 Broadway Ave, San Francisco, CA 9410"
+LINE 1: select '/120 Broadway Ave, San Francisco, CA 9410'::PostAddr...
+               ^
+psql:/REMOVED_PATH/queries2.sql:21: ERROR:  invalid input syntax for type PostAddress: "U7/-120 Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/-120 Broadway Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:22: ERROR:  invalid input syntax for type PostAddress: "U7/a120 Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/a120 Broadway Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:23: ERROR:  invalid input syntax for type PostAddress: "U7/1s20 Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/1s20 Broadway Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:24: ERROR:  invalid input syntax for type PostAddress: "U7/Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/Broadway Ave, San Francisco, CA 9410'::PostAddres...
+               ^
+psql:/REMOVED_PATH/queries2.sql:25: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadw2ay Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadw2ay Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:26: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway /Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadway /Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:27: ERROR:  invalid input syntax for type PostAddress: "U7/120, San Francisco, CA 9410"
+LINE 1: select 'U7/120, San Francisco, CA 9410'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:28: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San0 Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadway Ave, San0 Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:29: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, Ca 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, Ca 9410'::PostAd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:30: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, C0 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, C0 9410'::PostAd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:31: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, C* 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, C* 9410'::PostAd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:32: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, C 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, C 9410'::PostAdd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:33: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CAP 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CAP 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:34: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 9A10"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA 9A10'::PostAd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:35: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 941%"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA 941%'::PostAd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:36: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 941"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA 941'::PostAdd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:37: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 94103"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA 94103'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:38: ERROR:  invalid input syntax for type PostAddress: "U7/120Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/120Broadway Ave, San Francisco, CA 9410'::PostAdd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:39: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave,San Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadway Ave,San Francisco, CA 9410'::PostAdd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:40: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco,CA 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco,CA 9410'::PostAdd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:41: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA9410'::PostAdd...
+               ^
+psql:/REMOVED_PATH/queries2.sql:42: ERROR:  invalid input syntax for type PostAddress: " U7/120 Broadway Ave, San Francisco, CA 9410"
+LINE 1: select ' U7/120 Broadway Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:43: ERROR:  invalid input syntax for type PostAddress: "U7 /120 Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7 /120 Broadway Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:44: ERROR:  invalid input syntax for type PostAddress: "U7/ 120 Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/ 120 Broadway Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:45: ERROR:  invalid input syntax for type PostAddress: "U7/120  Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/120  Broadway Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:46: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway  Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadway  Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:47: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave , San Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadway Ave , San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:48: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave,  San Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadway Ave,  San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:49: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San  Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadway Ave, San  Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:50: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco , CA 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco , CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:51: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco,  CA 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco,  CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:52: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA  9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA  9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:53: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 9410 "
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA 9410 '::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:54: ERROR:  invalid input syntax for type PostAddress: "U7/, San Francisco, CA 9410"
+LINE 1: select 'U7/, San Francisco, CA 9410'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:55: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, , CA 9410"
+LINE 1: select 'U7/120 Broadway Ave, , CA 9410'::PostAddress;
+               ^
+psql:/REMOVED_PATH/queries2.sql:56: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco,  9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco,  9410'::PostAddr...
+               ^
+psql:/REMOVED_PATH/queries2.sql:57: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA "
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA '::PostAddres...
+               ^
+psql:/REMOVED_PATH/queries2.sql:58: ERROR:  invalid input syntax for type PostAddress: "U7/120, Broadway Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/120, Broadway Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:59: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway, Ave, San Francisco, CA 9410"
+LINE 1: select 'U7/120 Broadway, Ave, San Francisco, CA 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:60: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA, 9410"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA, 9410'::PostA...
+               ^
+psql:/REMOVED_PATH/queries2.sql:61: ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 9410,"
+LINE 1: select 'U7/120 Broadway Ave, San Francisco, CA 9410,'::PostA...
+               ^
+

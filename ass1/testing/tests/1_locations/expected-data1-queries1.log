@@ -1,0 +1,182 @@
+ count 
+-------
+    40
+(1 row)
+
+ lid |                          postadd                           
+-----+------------------------------------------------------------
+   1 | U19/36 Queen Ave, Southgate, AR 7279
+   2 | U3/100 Victoria Ave, Lakeside, AU 5135
+   3 | B33/240 Emerald Forest HWY, Hillsborough, NO 5865
+   4 | 240 Emerald Forest HWY, Hillsborough, NO 5865
+   5 | U40/182 George St, Westville, AU 4203
+   6 | U31/156 Queen St, Westville, EL 2992
+   7 | U15/173 Emerald Forest Hwy, Hillsborough, NO 5865
+   8 | U35/76 MARket St, Southgate, AR 7279
+   9 | U13/39 King Ave, Lakeside, AR 4988
+  10 | U27/432 Grand Emperor Ave, Greenwood, ZE 5860
+  11 | U3/190 Main Hwy, Southgate, NO 4486
+  12 | U36/431 PARk Rd, Easton, ZE 5499
+  13 | U22/7 StARlight Rd, NOrthside, AU 3024
+  14 | U30/477 Main St, Easton, ZE 5499
+  15 | U37/97 PARk St, Southgate, NO 4486
+  16 | U14/271 Sunset Horizon Ave, NOrthside, CE 6908
+  17 | U18/210 Main Hwy, Southgate, NO 4486
+  18 | U11/351 MARket Hwy, Southgate, NO 4486
+  19 | U24/392 CELestial GARden St, Easton, AU 7890
+  20 | U46/267 Station Rd, Greenwood, AU 9998
+  21 | U44/28 PARk St, Easton, CE 5270
+  22 | U32/252 CELestial GARden Rd, Hillsborough, AU 8699
+  23 | U46/53 Eternal HARmony Rd, Westville, AR 7802
+  24 | U25/438 Eternal HARmony Rd, Easton, AU 7890
+  25 | U17/488 King Hwy, NOrthside, AR 3204
+  26 | U11/280 Crystal Moonlight Serenade Hwy, Southgate, NO 4486
+  27 | U39/102 King Hwy, Southgate, NO 4486
+  28 | U27/345 Royal Heritage Hwy, Southgate, ZE 5927
+  29 | U5/226 Royal Heritage Ave, NOrthside, EL 4582
+  30 | U28/480 King Hwy, Lakeside, AR 4988
+  31 | U30/385 Queen Rd, CEntral, AU 8975
+  32 | U16/187 Victoria Rd, CEntral, ZE 6252
+  33 | U36/345 Sunset Horizon St, CEntral, CE 4092
+  34 | U35/189 Emerald Forest Ave, CEntral, AR 8590
+  35 | U46/187 MARket Hwy, Southgate, CE 9666
+  36 | U26/446 Station Rd, Easton, AU 7890
+  37 | U40/41 Royal Heritage St, Westville, AR 7802
+  38 | U39/41 Golden Willow Ave, Greenwood, CE 4523
+  39 | U49/56 King St, Greenwood, EL 7523
+  40 | U31/48 Church St, Greenwood, AR 5188
+(40 rows)
+
+ show_postcode 
+---------------
+ 7279
+ 5135
+ 5865
+ 5865
+ 4203
+ 2992
+ 5865
+ 7279
+ 4988
+ 5860
+ 4486
+ 5499
+ 3024
+ 5499
+ 4486
+ 6908
+ 4486
+ 4486
+ 7890
+ 9998
+ 5270
+ 8699
+ 7802
+ 7890
+ 3204
+ 4486
+ 4486
+ 5927
+ 4582
+ 4988
+ 8975
+ 6252
+ 4092
+ 8590
+ 9666
+ 7890
+ 7802
+ 4523
+ 7523
+ 5188
+(40 rows)
+
+ show_unit 
+-----------
+ U19
+ U3
+ B33
+ NULL
+ U40
+ U31
+ U15
+ U35
+ U13
+ U27
+ U3
+ U36
+ U22
+ U30
+ U37
+ U14
+ U18
+ U11
+ U24
+ U46
+ U44
+ U32
+ U46
+ U25
+ U17
+ U11
+ U39
+ U27
+ U5
+ U28
+ U30
+ U16
+ U36
+ U35
+ U46
+ U26
+ U40
+ U39
+ U49
+ U31
+(40 rows)
+
+                show                
+------------------------------------
+ Queen Ave, AR
+ Victoria Ave, AU
+ Emerald Forest HWY, NO
+ Emerald Forest HWY, NO
+ George St, AU
+ Queen St, EL
+ Emerald Forest Hwy, NO
+ MARket St, AR
+ King Ave, AR
+ Grand Emperor Ave, ZE
+ Main Hwy, NO
+ PARk Rd, ZE
+ StARlight Rd, AU
+ Main St, ZE
+ PARk St, NO
+ Sunset Horizon Ave, CE
+ Main Hwy, NO
+ MARket Hwy, NO
+ CELestial GARden St, AU
+ Station Rd, AU
+ PARk St, CE
+ CELestial GARden Rd, AU
+ Eternal HARmony Rd, AR
+ Eternal HARmony Rd, AU
+ King Hwy, AR
+ Crystal Moonlight Serenade Hwy, NO
+ King Hwy, NO
+ Royal Heritage Hwy, ZE
+ Royal Heritage Ave, EL
+ King Hwy, AR
+ Queen Rd, AU
+ Victoria Rd, ZE
+ Sunset Horizon St, CE
+ Emerald Forest Ave, AR
+ MARket Hwy, CE
+ Station Rd, AU
+ Royal Heritage St, AR
+ Golden Willow Ave, CE
+ King St, EL
+ Church St, AR
+(40 rows)
+
+

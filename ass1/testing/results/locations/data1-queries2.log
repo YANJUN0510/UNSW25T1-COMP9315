@@ -1,0 +1,23 @@
+CREATE INDEX
+SET
+ lid |               postadd                
+-----+--------------------------------------
+   1 | U19/36 Queen Ave, Southgate, AR 7279
+(1 row)
+
+                                       QUERY PLAN                                       
+----------------------------------------------------------------------------------------
+ Index Scan using locations_postadd_idx on locations  (REMOVED_TIME rows=1 REMOVED_WIDTH)
+   Index Cond: (postadd = 'U19/36 Queen Ave, Southgate, AR 7279'::postaddress)
+(2 rows)
+
+                                                            QUERY PLAN                                                            
+----------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using locations_postadd_idx on locations  (REMOVED_TIME rows=1 REMOVED_WIDTH) (REMOVED_TIME rows=1 loops=1)
+   Index Cond: (postadd = 'U19/36 Queen Ave, Southgate, AR 7279'::postaddress)
+REMOVED_TIME
+REMOVED_TIME
+(4 rows)
+
+SET
+

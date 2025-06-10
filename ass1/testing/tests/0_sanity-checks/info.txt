@@ -1,0 +1,11 @@
+
+
+================================================================================
+These Tests Will Check If You Have Basic Functionality for the PostAddress Type
+================================================================================
+
+Queries1 - Will your PostAddress type accept valid input?
+Queries2 - Will your PostAddress type reject invald input?
+Queries3 - Will your PostAddress type correctly identify True operatons?
+Queries4 - Will your PostAddress type correclty identify False operations?
+Queries5 - Will your PostAddress type correclty print the show_postcode(), show_unit(), and show()?

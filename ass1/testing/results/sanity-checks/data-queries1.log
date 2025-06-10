@@ -1,0 +1,74 @@
+
+-- Checking valid PostAddresss ... expect to see addresses echoed as their input
+
+             postaddress              
+--------------------------------------
+ U19/36 Queen Ave, Southgate, AR 7279
+(1 row)
+
+              postaddress               
+----------------------------------------
+ U3/100 Victoria Ave, Lakeside, AU 5135
+(1 row)
+
+                    postaddress                    
+---------------------------------------------------
+ B33/240 Emerald Forest HWY, Hillsborough, NO 5865
+(1 row)
+
+                  postaddress                  
+-----------------------------------------------
+ 240 Emerald Forest HWY, Hillsborough, NO 5865
+(1 row)
+
+              postaddress              
+---------------------------------------
+ u40/182 GEORgE ST, weStVILlE, AU 4203
+(1 row)
+
+             postaddress              
+--------------------------------------
+ U31/156 QUEEN St, wEStVIlLE, EL 2992
+(1 row)
+
+                    postaddress                    
+---------------------------------------------------
+ u15/173 eMerALd forest hWY, HIlLsBORougH, NO 5865
+(1 row)
+
+             postaddress              
+--------------------------------------
+ u35/76 MaRkeT ST, southgAtE, AR 7279
+(1 row)
+
+            postaddress             
+------------------------------------
+ U13/39 KiNg aVE, LAKeSIDE, AR 4988
+(1 row)
+
+                  postaddress                  
+-----------------------------------------------
+ U27/432 gRand emPERor AvE, GrEenWOOd, ZE 5860
+(1 row)
+
+             postaddress             
+-------------------------------------
+ U3/190 MAiN hWy, sOUTHgaTe, NO 4486
+(1 row)
+
+           postaddress            
+----------------------------------
+ u36/431 PArK RD, EAStOn, ZE 5499
+(1 row)
+
+              postaddress               
+----------------------------------------
+ U22/7 STaRliGHT rd, nOrtHsIde, AU 3024
+(1 row)
+
+           postaddress            
+----------------------------------
+ U30/477 MAIN ST, EASToN, ZE 0549
+(1 row)
+
+

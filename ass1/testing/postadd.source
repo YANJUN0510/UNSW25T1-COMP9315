@@ -1,0 +1,118 @@
+-- Register the new data types and functions defined in postadd.c
+
+CREATE FUNCTION postadd_in(cstring)
+   RETURNS PostAddress
+   AS '_OBJWD_/postadd'
+   LANGUAGE C IMMUTABLE STRICT;
+
+CREATE FUNCTION postadd_out(PostAddress)
+   RETURNS cstring
+   AS '_OBJWD_/postadd'
+   LANGUAGE C IMMUTABLE STRICT;
+
+-- now, we can create the type. The internallength specifies the size of the
+-- memory block required to hold the type (we need two 8-byte doubles).
+
+CREATE TYPE PostAddress (
+   internallength = VARIABLE,
+   input = postadd_in,
+   output = postadd_out,
+   alignment = int 
+);
+
+-- first, define the required operators
+CREATE FUNCTION postadd_less(PostAddress, PostAddress) RETURNS bool
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION postadd_less_equal(PostAddress, PostAddress) RETURNS bool
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION postadd_equal(PostAddress, PostAddress) RETURNS bool
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION postadd_not_equal(PostAddress, PostAddress) RETURNS bool
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION postadd_more_equal(PostAddress, PostAddress) RETURNS bool
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION postadd_more(PostAddress, PostAddress) RETURNS bool
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+
+CREATE FUNCTION postadd_similar(PostAddress, PostAddress) RETURNS bool
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION postadd_not_similar(PostAddress, PostAddress) RETURNS bool
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION postadd_hash(PostAddress) RETURNS int4
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+
+-- Define additional functions
+CREATE FUNCTION show_postcode(PostAddress) RETURNS text 
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION show(PostAddress) RETURNS text 
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+CREATE FUNCTION show_unit(PostAddress) RETURNS text 
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;  
+
+
+
+CREATE OPERATOR < (
+   leftarg = PostAddress, rightarg = PostAddress, procedure = postadd_less,
+   commutator = > , negator = >= ,
+   restrict = scalarltsel, join = scalarltjoinsel
+);
+CREATE OPERATOR <= (
+   leftarg = PostAddress, rightarg = PostAddress, procedure = postadd_less_equal,
+   commutator = >= , negator = > ,
+   restrict = scalarlesel, join = scalarlejoinsel
+);
+CREATE OPERATOR = (
+   leftarg = PostAddress, rightarg = PostAddress, procedure = postadd_equal,
+   commutator = = ,
+   negator = <> ,
+   restrict = eqsel, join = eqjoinsel
+);
+CREATE OPERATOR <> (
+   leftarg = PostAddress, rightarg = PostAddress, procedure = postadd_not_equal,
+   commutator = <> ,
+   negator = = ,
+   restrict = eqsel, join = eqjoinsel
+);
+CREATE OPERATOR >= (
+   leftarg = PostAddress, rightarg = PostAddress, procedure = postadd_more_equal,
+   commutator = <= , negator = < ,
+   restrict = scalargesel, join = scalargejoinsel
+);
+CREATE OPERATOR > (
+   leftarg = PostAddress, rightarg = PostAddress, procedure = postadd_more,
+   commutator = < , negator = <= ,
+   restrict = scalargtsel, join = scalargtjoinsel
+);
+CREATE OPERATOR ~ (
+   leftarg = PostAddress, rightarg = PostAddress, procedure = postadd_similar,
+   commutator = ~ , negator = !~ ,
+   restrict = eqsel, join = eqjoinsel
+);
+CREATE OPERATOR !~ (
+   leftarg = PostAddress, rightarg = PostAddress, procedure = postadd_not_similar,
+   commutator = !~ , negator = ~ ,
+   restrict = eqsel, join = eqjoinsel
+);
+
+
+CREATE FUNCTION postadd_compare(PostAddress, PostAddress) RETURNS integer
+   AS '_OBJWD_/postadd' LANGUAGE C IMMUTABLE STRICT;
+
+------------------------------------
+----THE HASH INDEXING OPERATOR CLASS
+------------------------------------
+CREATE OPERATOR CLASS postadd_ops
+   DEFAULT FOR TYPE PostAddress USING hash AS
+      OPERATOR          1       = ,
+      FUNCTION          1       postadd_hash(PostAddress);
+
+-- now we can make the operator class
+CREATE OPERATOR CLASS postadd_ops
+   DEFAULT FOR TYPE PostAddress USING btree AS
+      OPERATOR        1       < ,
+      OPERATOR        2       <= ,
+      OPERATOR        3       = ,
+      OPERATOR        4       >= ,
+      OPERATOR        5       > ,
+      FUNCTION        1       postadd_compare(PostAddress, PostAddress);
+

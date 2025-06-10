@@ -1,0 +1,40 @@
+
+-- Checking show_postcode(), show_unit(), show() ...
+-- Expect to see addresses echo'd in three forms: postcode, unit, short street name + state
+
+ show_postcode | show_unit |     show      
+---------------+-----------+---------------
+ 7279          | U19       | Queen Ave, AR
+(1 row)
+
+ show_postcode | show_unit |       show       
+---------------+-----------+------------------
+ 5135          | U3        | Victoria Ave, AU
+(1 row)
+
+ show_postcode | show_unit |          show          
+---------------+-----------+------------------------
+ 5865          | U33       | Emerald Forest HWY, NO
+(1 row)
+
+ show_postcode | show_unit |          show          
+---------------+-----------+------------------------
+ 5865          | NULL      | Emerald Forest HWY, NO
+(1 row)
+
+ show_postcode | show_unit |     show     
+---------------+-----------+--------------
+ 4988          | U13       | KiNg aVE, AR
+(1 row)
+
+ show_postcode | show_unit |     show     
+---------------+-----------+--------------
+ 4988          | NULL      | KiNg aVE, AR
+(1 row)
+
+ show_postcode | show_unit |     show     
+---------------+-----------+--------------
+ 0988          | U13       | KiNg aVE, AR
+(1 row)
+
+

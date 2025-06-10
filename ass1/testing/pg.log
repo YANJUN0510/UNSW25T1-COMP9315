@@ -1,0 +1,163 @@
+2025-06-11 02:43:34.562 AEST [1754827] LOG:  starting PostgreSQL 15.11 on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-06-11 02:43:34.563 AEST [1754827] LOG:  listening on Unix socket "/tmp/tmpyghmqp7b/.s.PGSQL.5432"
+2025-06-11 02:43:34.564 AEST [1754830] LOG:  database system was shut down at 2025-06-11 02:43:34 AEST
+2025-06-11 02:43:34.566 AEST [1754827] LOG:  database system is ready to accept connections
+2025-06-11 02:43:34.730 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:34.732 AEST [1754828] LOG:  checkpoint complete: wrote 6 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.003 s; sync files=5, longest=0.001 s, average=0.001 s; distance=4045 kB, estimate=4045 kB
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U19/ 36 Queen Ave, Southgate, AR 7279" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select 'U19/ 36 Queen Ave, Southgate, AR 7279'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U19/Queen Ave, Southgate, AR 7279" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select 'U19/Queen Ave, Southgate, AR 7279'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U19/36 Queen Ave, Southgate, A 7279" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select 'U19/36 Queen Ave, Southgate, A 7279'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "240 Emerald Forest HWY, Hillsborough, N3 5865" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select '240 Emerald Forest HWY, Hillsborough, N3 5865'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U19/36 Queen Ave, Southgate, AR7279" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select 'U19/36 Queen Ave, Southgate, AR7279'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U19/36 Queen Ave, Southgate, AR 72A9" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select 'U19/36 Queen Ave, Southgate, AR 72A9'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "19/36 Queen Ave, Southgate, AR 7279" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select '19/36 Queen Ave, Southgate, AR 7279'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "240 Emerald Forest HWY Hillsborough NO 5865" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select '240 Emerald Forest HWY Hillsborough NO 5865'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "240 Emerald Forest HwY, Hillsborough, no 5865" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select '240 Emerald Forest HwY, Hillsborough, no 5865'::PostAddress;
+2025-06-11 02:43:34.788 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "7/120 Broadway, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.788 AEST [1754866] STATEMENT:  select '7/120 Broadway, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "AB3/120 Broadway, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'AB3/120 Broadway, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "A7-/120 Broadway, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'A7-/120 Broadway, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "7U/120 Broadway, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select '7U/120 Broadway, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7U/120 Broadway, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7U/120 Broadway, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "A3//120 Broadway, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'A3//120 Broadway, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "/120 Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select '/120 Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/-120 Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7/-120 Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/a120 Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7/a120 Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/1s20 Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7/1s20 Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7/Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadw2ay Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7/120 Broadw2ay Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway /Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7/120 Broadway /Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7/120, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.789 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San0 Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.789 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San0 Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, Ca 9410" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, Ca 9410'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, C0 9410" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, C0 9410'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, C* 9410" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, C* 9410'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, C 9410" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, C 9410'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CAP 9410" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CAP 9410'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 9A10" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA 9A10'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 941%" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA 941%'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 941" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA 941'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 94103" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA 94103'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave,San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave,San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.790 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco,CA 9410" at character 8
+2025-06-11 02:43:34.790 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco,CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: " U7/120 Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select ' U7/120 Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7 /120 Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7 /120 Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/ 120 Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/ 120 Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120  Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120  Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway  Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway  Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave , San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave , San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave,  San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave,  San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San  Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San  Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco , CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco , CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco,  CA 9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco,  CA 9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA  9410" at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA  9410'::PostAddress;
+2025-06-11 02:43:34.791 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 9410 " at character 8
+2025-06-11 02:43:34.791 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA 9410 '::PostAddress;
+2025-06-11 02:43:34.792 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.792 AEST [1754866] STATEMENT:  select 'U7/, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.792 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, , CA 9410" at character 8
+2025-06-11 02:43:34.792 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, , CA 9410'::PostAddress;
+2025-06-11 02:43:34.792 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco,  9410" at character 8
+2025-06-11 02:43:34.792 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco,  9410'::PostAddress;
+2025-06-11 02:43:34.792 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA " at character 8
+2025-06-11 02:43:34.792 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA '::PostAddress;
+2025-06-11 02:43:34.792 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120, Broadway Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.792 AEST [1754866] STATEMENT:  select 'U7/120, Broadway Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.792 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway, Ave, San Francisco, CA 9410" at character 8
+2025-06-11 02:43:34.792 AEST [1754866] STATEMENT:  select 'U7/120 Broadway, Ave, San Francisco, CA 9410'::PostAddress;
+2025-06-11 02:43:34.792 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA, 9410" at character 8
+2025-06-11 02:43:34.792 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA, 9410'::PostAddress;
+2025-06-11 02:43:34.792 AEST [1754866] ERROR:  invalid input syntax for type PostAddress: "U7/120 Broadway Ave, San Francisco, CA 9410," at character 8
+2025-06-11 02:43:34.792 AEST [1754866] STATEMENT:  select 'U7/120 Broadway Ave, San Francisco, CA 9410,'::PostAddress;
+2025-06-11 02:43:34.803 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:34.822 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 1 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.020 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4045 kB, estimate=4045 kB
+2025-06-11 02:43:34.900 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:34.902 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4045 kB, estimate=4045 kB
+2025-06-11 02:43:34.977 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:34.979 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4045 kB, estimate=4045 kB
+2025-06-11 02:43:35.047 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.049 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4046 kB, estimate=4046 kB
+2025-06-11 02:43:35.140 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.141 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4071 kB, estimate=4071 kB
+2025-06-11 02:43:35.221 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.223 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4078 kB, estimate=4078 kB
+2025-06-11 02:43:35.299 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.301 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4072 kB, estimate=4077 kB
+2025-06-11 02:43:35.378 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.379 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4072 kB, estimate=4077 kB
+2025-06-11 02:43:35.469 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.471 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4085 kB, estimate=4085 kB
+2025-06-11 02:43:35.563 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.565 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4095 kB, estimate=4095 kB
+2025-06-11 02:43:35.654 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.656 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4085 kB, estimate=4094 kB
+2025-06-11 02:43:35.745 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.747 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4085 kB, estimate=4093 kB
+2025-06-11 02:43:35.836 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.837 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4099 kB, estimate=4099 kB
+2025-06-11 02:43:35.928 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:35.930 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4088 kB, estimate=4098 kB
+2025-06-11 02:43:36.169 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:36.171 AEST [1754828] LOG:  checkpoint complete: wrote 5 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4373 kB, estimate=4373 kB
+2025-06-11 02:43:36.413 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:36.415 AEST [1754828] LOG:  checkpoint complete: wrote 4 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=4299 kB, estimate=4365 kB
+2025-06-11 02:43:38.102 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:38.104 AEST [1754828] LOG:  checkpoint complete: wrote 9 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=7117 kB, estimate=7117 kB
+2025-06-11 02:43:39.817 AEST [1754828] LOG:  checkpoint starting: immediate force wait
+2025-06-11 02:43:39.819 AEST [1754828] LOG:  checkpoint complete: wrote 9 buffers (0.1%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=4, longest=0.001 s, average=0.001 s; distance=6396 kB, estimate=7045 kB
+2025-06-11 02:43:39.830 AEST [1754827] LOG:  received fast shutdown request
+2025-06-11 02:43:39.830 AEST [1754827] LOG:  aborting any active transactions
+2025-06-11 02:43:39.831 AEST [1754827] LOG:  background worker "logical replication launcher" (PID 1754833) exited with exit code 1
+2025-06-11 02:43:39.831 AEST [1754828] LOG:  shutting down
+2025-06-11 02:43:39.831 AEST [1754828] LOG:  checkpoint starting: shutdown immediate
+2025-06-11 02:43:39.832 AEST [1754828] LOG:  checkpoint complete: wrote 1 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.001 s; sync files=1, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=6341 kB
+2025-06-11 02:43:39.835 AEST [1754827] LOG:  database system is shut down
